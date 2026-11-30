@@ -46,7 +46,7 @@ Resources:
       FunctionName: !Sub "${AWS::StackName}-api"
       CodeUri: .
       Handler: run.sh
-      Runtime: python3.12
+      Runtime: python3.13
       AutoPublishAlias: live
       PermissionsBoundary: !If [HasPermissionsBoundary, !Ref PermissionsBoundaryArn, !Ref AWS::NoValue]
       RolePath: !Ref RolePath

@@ -5,6 +5,7 @@ stack = "python"
 template = "fastapi"
 ci = "github"
 language = "python"
+runtime = "python3.13"
 
 [source_host]
 kind = "github"
@@ -16,6 +17,8 @@ changelog = "conventional"
 
 [gitflow.protection]
 enforce = true
+
+[services]
 
 [deploy]
 target = "aws/lambda"
