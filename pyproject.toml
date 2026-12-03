@@ -8,15 +8,15 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = "^3.12"
-fastapi = "^0.141.0"
-uvicorn = { extras = ["standard"], version = "^0.34.0" }
+fastapi = ">=0.141,<0.166"
+uvicorn = { extras = ["standard"], version = ">=0.34,<0.55" }
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.0"
-httpx = "^0.28.0"
+httpx = ">=0.28,<0.30"
 
 [tool.poetry.group.code-quality.dependencies]
-ruff = "^0.16.0"
+ruff = ">=0.16,<0.18"
 mypy = "^1.13.0"
 
 [tool.ruff]
